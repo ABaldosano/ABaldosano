@@ -2,245 +2,156 @@
 
 <img src="./assets/banner.svg" alt="Arthur Baldosano Jr., Systems and Data Analyst" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=7C3AED&center=true&vCenter=true&width=760&lines=Systems+%26+Data+Analyst+%7C+Puerto+Princesa%2C+Palawan;Developing+ATLAS-PSU%2C+a+scheduling+system+for+academic+departments;Building+web+platforms+and+data+tools;Studying+SQL%2C+Power+BI%2C+Excel%2C+and+Python+for+data+analysis)](https://git.io/typing-svg)
-
 <br/>
 
 ![School](https://img.shields.io/badge/BSIT-Palawan%20State%20University-7c3aed?style=flat-square)
 ![Year](https://img.shields.io/badge/Year-3rd%20Year-6d28d9?style=flat-square)
-![Track](https://img.shields.io/badge/Track-Data%20Analytics%20%26%20E--Commerce-4f46e5?style=flat-square)
-![Grad](https://img.shields.io/badge/Graduating-2028-5b21b6?style=flat-square)
+![Focus](https://img.shields.io/badge/Focus-Data%20and%20Systems%20Analytics-4f46e5?style=flat-square)
+![Graduating](https://img.shields.io/badge/Graduating-Mid%202028-5b21b6?style=flat-square)
 ![Location](https://img.shields.io/badge/Puerto%20Princesa%2C%20PH-4f46e5?style=flat-square)
 
 <br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-arthurr.gt.tc-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.arthurr.gt.tc/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arthur-v-baldosano-jr-2b5607406)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Arthur%20Baldosano%20Jr.-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arthur-v-baldosano-jr-2b5607406)
 [![Email](https://img.shields.io/badge/Email-Contact-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arthurjuniorbaldosano@gmail.com)
-[![Upwork](https://img.shields.io/badge/Upwork-Hire%20Me-6fda44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01746d5ba8ae90ffb9?mp_source=share)
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=ABaldosano&style=flat-square&color=7c3aed&label=Profile+Views)
-![GitHub Followers](https://img.shields.io/github/followers/ABaldosano?style=flat-square&color=6d28d9&label=Followers)
-![GitHub Stars](https://img.shields.io/github/stars/ABaldosano?style=flat-square&color=4f46e5&label=Stars)
+[![Upwork](https://img.shields.io/badge/Upwork-Profile-6fda44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01746d5ba8ae90ffb9?mp_source=share)
 
 </div>
 
 ---
 
-## ⬡ About
+## About
 
-I am a third-year Bachelor of Science in Information Technology student at Palawan State University, specializing in Data Analytics and E-Commerce. I currently serve as President of PSU-SITE, the university's IT student organization.
+I am a third-year Bachelor of Science in Information Technology student at Palawan State University. My specializations are data and systems analytics, and technical SEO. I was President of PSU-SITE, the university's IT student organization, from August 2025 to November 2026.
 
-My primary discipline is systems and data analysis. I translate institutional requirements into system designs, then implement them as full-stack web applications. Full-stack development is the method by which I deliver the work, not the focus of my practice.
+My main discipline is systems and data analysis. I work out what a system has to do before I write any code: who uses it, what data it handles, and where it is likely to fail. Then I build it. Full-stack development is how I deliver the work, not what I identify as.
 
-My main project is **ATLAS-PSU**, my thesis: a teaching load and class scheduling system for the PSU College of Sciences. Beyond academics, I contribute to affiliate and market data products with **[Centrilign](https://github.com/Centrilign)**, where I work with Involve Asia on affiliate marketing and web development for PinnedPicks.
-
-**Areas of work**
-- Systems that address concrete problems in academic offices and classrooms
-- Full-stack web applications built from scratch, with deliberate interface design
-- Scheduling, optimization, and data reporting
-- Locally hosted and API-based AI tools
-- Small commerce products that can be measured and evaluated
+My most recent project is ATLAS PSU, a teaching load assignment system for the College of Sciences. I led the 13-member group behind it and built the full-stack architecture. It won 1st Place, Most Innovative Study and Best Presenter at the 4th PAL-SU IT Department UI/UX Design Case Study Competition.
 
 ---
 
-## ⬡ Current Status
+## Current work
 
 | Area | Details |
 |------|---------|
-| Developing | ATLAS-PSU, currently undergoing a major UI/UX revision with my thesis group |
+| ATLAS PSU | Published the case study paper in November 2026. Planning updates based on the competition panel's feedback |
+| PinnedPicks | Maintaining a Shopee affiliate catalog and its Pinterest account |
+| Independent work | Technical SEO and GA4 and GTM tracking, applied to my own sites first |
 | Studying | SQL, Power BI, Excel, Python for data analysis, and statistics |
-| Maintaining | PinnedPicks, a Shopee affiliate catalog with a dedicated admin backend |
-| Paused | RiseFromNothing and Cruxible, due to academic commitments |
-| Concluding | My term as PSU-SITE President, including the transition to incoming officers |
 
 ---
 
-## ⬡ Tech Stack
+## Tech stack
 
-**Languages**
+[![Skill Icons](https://skillicons.dev/icons?i=html,css,js,python,flask,fastapi,postgres,supabase,git,github,powerbi,cloudflare&theme=dark)](https://skillicons.dev)
 
-[![Skill Icons](https://skillicons.dev/icons?i=html,css,js,python&theme=dark)](https://skillicons.dev)
+Frontends are written in plain HTML, CSS and JavaScript without frameworks. Other tools include Render, Pyodide, Screaming Frog and Lighthouse.
 
-**Backend, data, and tooling**
-
-[![Skill Icons](https://skillicons.dev/icons?i=flask,fastapi,postgres,supabase,git,github,vscode&theme=dark)](https://skillicons.dev)
-
-**Graphics and hosting**
-
-[![Skill Icons](https://skillicons.dev/icons?i=threejs,cloudflare,vercel&theme=dark)](https://skillicons.dev)
-![Railway](https://img.shields.io/badge/Railway-0b0d0e?style=for-the-badge&logo=railway&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46e3b7?style=for-the-badge&logo=render&logoColor=black)
-
-> Frontends are written in vanilla HTML, CSS custom properties, and ES6+ JavaScript, without frameworks or templates.
-> Additional tools: Ollama, Capacitor, Pyodide, GitHub Pages.
+| Domain | Details |
+|--------|---------|
+| Systems analysis and design | Requirements gathering, stakeholder interviews, case studies, system design |
+| Data analytics | SQL, Python, Power BI, statistics. Excel in progress |
+| Optimization | CP-SAT constraint programming and genetic algorithms for scheduling |
+| Web analytics and SEO | GA4, Google Tag Manager, Search Console, structured data, Consent Mode v2 |
+| Development | Flask, FastAPI, PostgreSQL, Supabase, vanilla JavaScript |
 
 ---
 
-## ⬡ Analyst and Systems Skills
+## Projects
 
-| Domain | Level | Details |
-|--------|-------|---------|
-| Systems Analysis and Design | ◆◆◆◆◇ | Requirements gathering, interviews, case studies, and system design for university offices |
-| Scheduling and Optimization | ◆◆◆◆◇ | Constraint-based and evolutionary approaches to teaching load assignment |
-| Data Analytics | ◆◆◆◇◇ | Dashboards, reporting, and analytics, with continuing study of SQL, Power BI, and Excel |
-| Full-Stack Development | ◆◆◆◆◇ | Flask, FastAPI, Supabase, PostgreSQL, and vanilla JavaScript frontends |
-| Affiliate and Commerce Systems | ◆◆◆◆◇ | Live catalog, SEO, Pinterest traffic, and an admin panel that publishes without code changes |
-| LLM Integration | ◆◆◆◇◇ | Ollama local inference, Gemini JSON output, and a Cloudflare Worker chatbot |
+Personal projects are under [ABaldosano](https://github.com/ABaldosano). Some web products are under [Centrilign](https://github.com/Centrilign).
 
----
+### ATLAS PSU: Teaching Load Scheduler
 
-## ⬡ Featured Projects
+A decision-support system that helps department chairpersons at the PSU College of Sciences assign teaching loads and build class schedules. I led a 13-member group (3 programmers) and developed the full-stack architecture. I also interviewed College of Sciences department heads to validate the requirements.
 
-> Personal projects are hosted under [**ABaldosano**](https://github.com/ABaldosano). Products to which I contributed are hosted under [**Centrilign**](https://github.com/Centrilign).
-
-<details open>
-<summary><strong>ATLAS-PSU: Teaching Load Assignment System</strong></summary>
-
-<br/>
-
-My thesis project. A decision-support system that assists department chairpersons at the PSU College of Sciences in assigning teaching loads and preparing class schedules. I developed it independently and completed the proposal prototype defense. The final defense is forthcoming.
-
-| Attribute | Details |
-|-----------|---------|
-| Scope | PSU College of Sciences |
-| Status | Active development |
+| | |
+|---|---|
+| Stack | CP-SAT, genetic algorithm, Flask, Supabase PostgreSQL, vanilla JavaScript |
+| Period | Apr 2026 to Nov 2026 |
+| Result | 1st Place, Most Innovative Study and Best Presenter, 4th PAL-SU IT Department UI/UX Design Case Study Competition |
+| Live site | [atlas-psu.onrender.com](https://atlas-psu.onrender.com) |
 | Repository | Private |
 
-</details>
+### Technical SEO audit: portfolio site
 
-<details>
-<summary><strong>PinnedPicks: Affiliate Catalog</strong></summary>
+A 16-page audit of [www.arthurr.gt.tc](https://www.arthurr.gt.tc/) with a prioritized fix list, followed by the fixes.
 
-<br/>
+- Reduced mobile Total Blocking Time from 6,790 ms to about 40 ms
+- Raised the Lighthouse Accessibility score from 95 to 100
+- Fixed a Google tag that fired twice in GTM and set Consent Mode v2 to deny storage by default
 
-A curated Shopee product catalog supported by a Pinterest content strategy. Through an admin panel, a product link is converted via the Involve Asia API, matched with its image, and approved for publication without any code changes or redeployment.
+The portfolio also includes a Cloudflare Worker chatbot with rate limiting and an in-browser Python IDE built on Pyodide. Repository: [ABaldosano/My_Portfolio](https://github.com/ABaldosano/My_Portfolio).
 
-| Attribute | Details |
-|-----------|---------|
+### PinnedPicks: affiliate catalog
+
+A Shopee product catalog with an admin dashboard. A product link is converted through the Involve Asia API, matched with its image, and published after approval, with no code change or redeployment. The site includes structured data and PWA support.
+
+| | |
+|---|---|
 | Stack | HTML, CSS, JavaScript, Supabase |
-| Channel | Shopee (Amazon and SHEIN are on hold pending platform approval) |
-| Traffic | Pinterest, over 2.8 million impressions since June 2026 |
-| Extras | Full SEO implementation, PWA manifest, cookie consent system |
-| Status | Live |
-| Repository | [Centrilign/pinnedpicks](https://github.com/Centrilign/pinnedpicks) |
+| Traffic | Organic Pinterest account with 7.6M impressions and 327K engagements since June 2026, about 1.5M monthly views |
 | Site | [www.pinnedpicks.gt.tc](https://www.pinnedpicks.gt.tc/) |
+| Repository | [Centrilign/pinnedpicks](https://github.com/Centrilign/pinnedpicks) |
 
-Traffic has been substantial, while conversions remain minimal. The project serves primarily as a testing ground for studying how affiliate funnels perform.
+Most Pinterest views come from general content, and few visitors convert to affiliate sales. I treat the project as a testing ground for how affiliate funnels perform.
 
-</details>
+### NeuralGrid: handwriting recognizer
 
-<details>
-<summary><strong>NeuralGrid: Handwriting Recognizer</strong></summary>
+A neural network written from scratch in JavaScript, with no machine learning libraries. Mercury 0.1 reads the digits 0 to 9. Mercury 0.2 adds uppercase letters A to Z and a mode toggle. Finished in July 2026.
 
-<br/>
-
-A handwriting recognizer implemented from scratch in JavaScript, without machine learning libraries. Mercury 0.1 recognizes the digits 0 to 9. Mercury 0.2 adds uppercase letters A to Z and a mode toggle.
-
-| Attribute | Details |
-|-----------|---------|
+| | |
+|---|---|
 | Stack | Vanilla JavaScript, Canvas |
-| Models | Mercury 0.1 (digits), Mercury 0.2 (digits and letters) |
 | Live | [abaldosano.github.io/NeuralGridEngine](https://abaldosano.github.io/NeuralGridEngine/) |
 
-</details>
+### PSU_AcadRes: AI academic resource platform
 
-<details>
-<summary><strong>RiseFromNothing and Cruxible: Game and Engine</strong></summary>
+A platform that takes uploaded documents and returns summaries, flashcards, quizzes, glossary terms and key concepts. It uses FastAPI, local Ollama inference and role-based access control. The title proposal has been defended. It grew out of Buzy-Reviewer.
 
-<br/>
-
-RiseFromNothing is a 3D idle city-builder on Three.js in which the player advances through a job ladder and develops a network of businesses. Cruxible is the underlying engine, featuring a map editor with undo and redo, radial symmetry, copy and paste, and drag-to-delete, along with Capacitor builds for Android.
-
-| Attribute | Details |
-|-----------|---------|
-| Stack | JavaScript (ES Modules), Three.js, Capacitor |
-| Features | NPC pathfinding, day-night cycle, real estate system, business panels, modular codebase |
-| Status | Paused due to academic commitments |
-| Repository | [ABaldosano/RiseFromNothing](https://github.com/ABaldosano/RiseFromNothing) |
-| Demo | [abaldosano.github.io/RiseFromNothing](https://abaldosano.github.io/RiseFromNothing/) |
-
-</details>
-
-<details>
-<summary><strong>PSU_AcadRes: AI Academic Resource Platform</strong></summary>
-
-<br/>
-
-A platform that accepts uploaded documents and returns summaries, flashcards, quizzes, glossary terms, and key concepts. It is built with FastAPI and local Ollama inference, with role-based access control. The title proposal has been defended. The platform evolved from Buzy-Reviewer.
-
-| Attribute | Details |
-|-----------|---------|
-| Stack | JavaScript, Python, FastAPI, Ollama (Llama3), RBAC |
-| Status | Live prototype |
+| | |
+|---|---|
+| Stack | JavaScript, Python, FastAPI, Ollama (Llama 3), RBAC |
 | Repository | [ABaldosano/PSU_AcadRes](https://github.com/ABaldosano/PSU_AcadRes) |
 | Demo | [abaldosano.github.io/PSU_AcadRes](https://abaldosano.github.io/PSU_AcadRes/) |
 
-</details>
+### CrypStockDash: market data viewer
 
-<details>
-<summary><strong>Portfolio Site: arthurr.gt.tc</strong></summary>
+A viewer for live stock and cryptocurrency data that needs no account or login.
 
-<br/>
-
-A hand-built portfolio without frameworks. It includes a Cloudflare Worker chatbot (Gemini JSON output, KV rate limiting, and prompt-leak detection), an in-browser Python IDE running on Pyodide, light and dark modes, and a complete SEO implementation across six pages using Person, FAQPage, ItemList, and ScholarlyArticle schemas, hreflang alternates, and Dublin Core metadata.
-
-| Attribute | Details |
-|-----------|---------|
-| Stack | HTML5, CSS3, Vanilla JS, Cloudflare Workers, Pyodide |
-| Site | [www.arthurr.gt.tc](https://www.arthurr.gt.tc/) |
-| Repository | [ABaldosano/My_Portfolio](https://github.com/ABaldosano/My_Portfolio) |
-
-</details>
-
-<details>
-<summary><strong>CrypStockDash: Market Data Viewer</strong></summary>
-
-<br/>
-
-A viewer that returns live data for any stock or cryptocurrency ticker, with no account or login required.
-
-| Attribute | Details |
-|-----------|---------|
-| Stack | HTML, CSS, JavaScript, Finance API |
+| | |
+|---|---|
+| Stack | HTML, CSS, JavaScript, finance API |
 | Repository | [Centrilign/crypstockdash](https://github.com/Centrilign/crypstockdash) |
 | Site | [www.crypstockdash.page.gd](https://www.crypstockdash.page.gd/) |
 
-</details>
-
-<details>
-<summary><strong>Additional and earlier work</strong></summary>
-
-<br/>
+### Earlier work
 
 | Project | Description |
 |---------|-------------|
-| [PostgreSQL CRUD Dashboard](https://github.com/ABaldosano) | Full CRUD application with parameterized queries, server-side validation, and a profanity filter, deployed on Railway and Supabase |
-| [ProductSortGame](https://github.com/ABaldosano/ProductSortGame) | Falling-item sorting game, originally a C# WinForms Data Structures and Algorithms finals project and later ported to the web. [Play](https://abaldosano.github.io/ProductSortGame/) |
-| [Updated-Faculty-Workload-Balancing-System](https://github.com/ABaldosano/Updated-Faculty-Workload-Balancing-System) | The earlier workload balancer from which ATLAS-PSU evolved |
-| [Buzy-Reviewer](https://github.com/ABaldosano/Buzy-Reviewer) | Interactive study tool and direct predecessor of PSU_AcadRes. [Demo](https://abaldosano.github.io/Buzy-Reviewer/index.html) |
-| [Cyberpunk2077](https://github.com/ABaldosano/Cyberpunk2077) | Interface experiment with a neon, Night City aesthetic. [View](https://abaldosano.github.io/Cyberpunk2077/) |
-| [deathstranding](https://github.com/ABaldosano/deathstranding) | Interface experiment with an atmospheric aesthetic. [View](https://abaldosano.github.io/deathstranding/) |
-| [productdiscoveryformat1](https://github.com/ABaldosano/productdiscoveryformat1) and [2](https://github.com/ABaldosano/productdiscoveryformat2) | Two commissioned product discovery layouts. [Format 1](https://abaldosano.github.io/productdiscoveryformat1/), [Format 2](https://abaldosano.github.io/productdiscoveryformat2/) |
-
-</details>
+| [RiseFromNothing](https://github.com/ABaldosano/RiseFromNothing) | A 3D idle city-builder on Three.js with its own map-editor engine, Cruxible. Paused. [Demo](https://abaldosano.github.io/RiseFromNothing/) |
+| [PostgreSQL CRUD Dashboard](https://github.com/ABaldosano) | A full CRUD application with parameterized queries, server-side validation, and a profanity filter. Currently offline, to be redeployed on Render |
+| [ProductSortGame](https://github.com/ABaldosano/ProductSortGame) | A falling-item sorting game, first a C# WinForms Data Structures and Algorithms finals project and later ported to the web. [Play](https://abaldosano.github.io/ProductSortGame/) |
+| [Updated-Faculty-Workload-Balancing-System](https://github.com/ABaldosano/Updated-Faculty-Workload-Balancing-System) | The earlier workload balancer that ATLAS PSU grew out of |
+| [Buzy-Reviewer](https://github.com/ABaldosano/Buzy-Reviewer) | An interactive study tool and the predecessor of PSU_AcadRes. [Demo](https://abaldosano.github.io/Buzy-Reviewer/index.html) |
+| [Cyberpunk2077](https://github.com/ABaldosano/Cyberpunk2077) | An interface experiment with a neon aesthetic. [View](https://abaldosano.github.io/Cyberpunk2077/) |
+| [deathstranding](https://github.com/ABaldosano/deathstranding) | An interface experiment with an atmospheric aesthetic. [View](https://abaldosano.github.io/deathstranding/) |
+| [productdiscoveryformat1](https://github.com/ABaldosano/productdiscoveryformat1) and [2](https://github.com/ABaldosano/productdiscoveryformat2) | Two product discovery layouts. [Format 1](https://abaldosano.github.io/productdiscoveryformat1/), [Format 2](https://abaldosano.github.io/productdiscoveryformat2/) |
 
 ---
 
-## ⬡ Experience
+## Experience
 
-**President** · Society of Information Technology Enthusiasts (PSU-SITE)
-`Aug 2024 to 2026`
+**PSU-SITE, Society of Information Technology Enthusiasts**
 
-Led PSU's IT student organization through events, general assemblies, officer elections, constitutional amendments, and a full audit cycle. Currently completing the transition to incoming officers.
+President, Aug 2025 to Nov 2026. Vice President Internal, Jan 2025 to Aug 2025.
 
-- Organized seminars, workshops, and inter-collegiate events
-- Represented BSIT students in institutional and organizational settings
-- Managed the organization's finances and audit documentation, including corrective submissions for A.Y. 2025-26
+I took over the presidency's duties in the second semester of A.Y. 2024-25 and was elected President for A.Y. 2025-26. I formally stepped down at the new officers' first General Assembly. The treasurer handled finance, and I handled the rest of the operations.
 
-![Leadership](https://img.shields.io/badge/Student%20Leadership-PSU--SITE-7c3aed?style=flat-square)
+- Handled official correspondence and compliance, project allocation, chairperson coordination, and liaison with student governments and the Office of Student Affairs
+- Led officer elections, constitution and bylaws amendments, and the General Assembly of A.Y. 2025-26
+- Contributed to moving the organization's audit opinion from a disclaimer (1st semester, A.Y. 2024-25) to qualified, which held for three consecutive semesters
 
 ---
 
@@ -255,85 +166,32 @@ Contribute to affiliate platforms, market data tools, and game assets, covering 
 
 ---
 
-## ⬡ Achievements
+## Publications
 
-<div align="center">
+Both papers are on Zenodo.
 
-| Recognition | Details |
-|-------------|---------|
-| PSU-SITE President | Elected to lead PSU's IT student organization |
-| ATLAS-PSU | Independently developed, completed the proposal prototype defense, and now operating with a live database |
-| Live products | PinnedPicks, CrypStockDash, ATLAS-PSU, PSU_AcadRes, and the portfolio site are all in operation |
-| Research | Position paper on AI literacy published on Zenodo |
-| Contributions | 748 GitHub contributions in the last year |
-| Certifications | 16 listed on my portfolio, spanning AI, data analytics, and marketing |
-
-</div>
+- **ATLAS PSU: A Teaching Load Assignment and Management System for Department Chairpersons of the College of Sciences at Palawan State University.** November 2026. First of 13 authors. [doi.org/10.5281/zenodo.24479345](https://doi.org/10.5281/zenodo.24479345)
+- **Embedding AI Literacy in Philippine Higher Education: A National Strategy for Workforce Readiness in the Age of Artificial Intelligence.** June 2026. Sole author. [doi.org/10.5281/zenodo.20766486](https://doi.org/10.5281/zenodo.20766486)
 
 ---
 
-## ⬡ Research
+## Education and certifications
 
-**Published on Zenodo**
+Palawan State University, BS Information Technology, expected mid-2028. President's Lister, GWA 1.450 (1st semester, A.Y. 2024-25).
 
-- **AI Literacy in Philippine Higher Education**: a position paper examining how AI literacy is, and is not, addressed across Philippine higher education institutions. It received a formal critique on LinkedIn from an Ateneo BUILD director, to which I responded.
-
-**In progress**
-
-- A second position paper applying Abraham Wald's survivorship bias framework to the detection of AI-generated content. Currently on hold.
-
-![Research](https://img.shields.io/badge/Published-Zenodo-1682D4?style=flat-square&logo=zenodo&logoColor=white)
+![Google](https://img.shields.io/badge/Google-Analytics%20Certification-4285f4?style=flat-square&logo=google&logoColor=white)
+![HubSpot](https://img.shields.io/badge/HubSpot-SEO%2C%20Digital%20Marketing%2C%20Email%20Marketing-ff7a59?style=flat-square&logo=hubspot&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-Data%20Analytics%20Essentials%20and%20Intro%20to%20Data%20Science-049fd9?style=flat-square&logo=cisco&logoColor=white)
+![Microsoft](https://img.shields.io/badge/Microsoft%20and%20LinkedIn-Career%20Essentials%20in%20Generative%20AI-0078d4?style=flat-square&logo=microsoft&logoColor=white)
 
 ---
 
-## ⬡ Certifications
-
-![HubSpot](https://img.shields.io/badge/HubSpot-Content%20Marketing-ff7a59?style=flat-square&logo=hubspot&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco-AI%20Courses-049fd9?style=flat-square&logo=cisco&logoColor=white)
-![Microsoft](https://img.shields.io/badge/Microsoft%20%2F%20LinkedIn-Generative%20AI%20Essentials-0078d4?style=flat-square&logo=microsoft&logoColor=white)
-![Data](https://img.shields.io/badge/Data%20Analytics-Essentials-7c3aed?style=flat-square)
-![PMI](https://img.shields.io/badge/PMI-Kickoff-1f4e79?style=flat-square)
-![TESDA](https://img.shields.io/badge/e--TESDA-Visual%20Graphic%20Design%20NC%20III%20(in%20progress)-6d28d9?style=flat-square)
-
-> Planned next: one additional data analytics certification, and PMI's CAPM shortly after graduation.
-
----
-
-## ⬡ Current Focus
-
-```yaml
-current_focus:
-  developing:
-    - ATLAS-PSU
-    - Web products
-  studying:
-    - SQL, Power BI, Excel, and Python for data analysis
-    - Statistics
-  paused:
-    - RiseFromNothing and Cruxible
-  approach:
-    - Analyze requirements first, design the system, then write code
-    - Build from scratch rather than from templates
-    - Own the full cycle from concept to deployment
-```
-
----
-
-## ⬡ Connect
+## Contact
 
 <div align="center">
 
 [![Gmail](https://img.shields.io/badge/Gmail-arthurjuniorbaldosano%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arthurjuniorbaldosano@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Arthur%20Baldosano%20Jr.-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arthur-v-baldosano-jr-2b5607406)
-[![GitHub](https://img.shields.io/badge/GitHub-ABaldosano-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ABaldosano)
 [![Portfolio](https://img.shields.io/badge/Portfolio-arthurr.gt.tc-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.arthurr.gt.tc/)
-
-</div>
-
----
-
-<div align="center">
-
-*Based in Puerto Princesa, Philippines.*
 
 </div>
