@@ -27,8 +27,8 @@
   <g font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
     <text x="70" y="115" font-size="58" font-weight="700" fill="#ffffff">Arthur Baldosano Jr.</text>
     <rect x="72" y="136" width="120" height="5" rx="2.5" fill="url(#accent)"/>
-    <text x="70" y="182" font-size="24" fill="#c4b5fd">Systems &amp; Data Analyst  |  Full-Stack Builder</text>
-    <text x="70" y="216" font-size="18" fill="#9ca3af">BSIT @ Palawan State University  |  Puerto Princesa, Philippines</text>
+    <text x="70" y="182" font-size="24" fill="#c4b5fd">Systems &amp; Data Analyst  |  BSIT Student</text>
+    <text x="70" y="216" font-size="18" fill="#9ca3af">Palawan State University  |  Puerto Princesa, Philippines</text>
   </g>
 
   <g transform="translate(930 60)" fill="none" stroke="url(#accent)" stroke-width="2" opacity="0.9">
