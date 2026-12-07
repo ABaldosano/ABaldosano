@@ -147,11 +147,11 @@ A viewer for live stock and cryptocurrency data that needs no account or login.
 
 President, Aug 2025 to Nov 2026. Vice President Internal, Jan 2025 to Aug 2025.
 
-I took over the presidency's duties in the second semester of A.Y. 2024-25 and was elected President for A.Y. 2025-26. I formally stepped down at the new officers' first General Assembly. The treasurer handled finance, and I handled the rest of the operations.
+I was elected President for A.Y. 2025-26 and held the role from August 2025. I formally stepped down at the new officers' first General Assembly. The treasurer handled finance, and I handled the rest of the operations.
 
 - Handled official correspondence and compliance, project allocation, chairperson coordination, and liaison with student governments and the Office of Student Affairs
-- Led officer elections, constitution and bylaws amendments, and the General Assembly of A.Y. 2025-26
-- Contributed to moving the organization's audit opinion from a disclaimer (1st semester, A.Y. 2024-25) to qualified, which held for three consecutive semesters
+- Led officer elections, constitution and bylaws amendments, and the two General Assemblies of A.Y. 2025-26
+- Helped move the organization's audit opinion, inherited from the previous administration as a disclaimer (1st semester, A.Y. 2024-25), to qualified, which held for three consecutive semesters
 
 ---
 
@@ -171,7 +171,7 @@ Contribute to affiliate platforms, market data tools, and game assets, covering 
 Both papers are on Zenodo.
 
 - **ATLAS PSU: A Teaching Load Assignment and Management System for Department Chairpersons of the College of Sciences at Palawan State University.** November 2026. First of 13 authors. [doi.org/10.5281/zenodo.24479345](https://doi.org/10.5281/zenodo.24479345)
-- **Embedding AI Literacy in Philippine Higher Education: A National Strategy for Workforce Readiness in the Age of Artificial Intelligence.** June 2026. Sole author. [doi.org/10.5281/zenodo.20766486](https://doi.org/10.5281/zenodo.20766486)
+- **Embedding AI Literacy in Philippine Higher Education: A National Strategy for Workforce Readiness in the Age of Artificial Intelligence.** Position paper. June 2026. Sole author. [doi.org/10.5281/zenodo.20766486](https://doi.org/10.5281/zenodo.20766486)
 
 ---
 
