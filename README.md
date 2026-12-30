@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Arthur Baldosano Jr., Systems and Data Analyst" width="100%" />
+<img src="./assets/banner.svg" alt="Arthur Baldosano Jr., Business Analyst" width="100%" />
 
 <br/>
 
 ![School](https://img.shields.io/badge/BSIT-Palawan%20State%20University-7c3aed?style=flat-square)
 ![Year](https://img.shields.io/badge/Year-3rd%20Year-6d28d9?style=flat-square)
-![Focus](https://img.shields.io/badge/Focus-Data%20and%20Systems%20Analytics-4f46e5?style=flat-square)
+![Focus](https://img.shields.io/badge/Focus-Business%20Analysis-4f46e5?style=flat-square)
 ![Graduating](https://img.shields.io/badge/Graduating-Mid%202028-5b21b6?style=flat-square)
 ![Location](https://img.shields.io/badge/Puerto%20Princesa%2C%20PH-4f46e5?style=flat-square)
 
@@ -25,7 +25,7 @@
 
 I am a third-year Bachelor of Science in Information Technology student at Palawan State University. My specializations are data and systems analytics, and technical SEO. I was President of PSU-SITE, the university's IT student organization, from August 2025 to November 2026.
 
-My main discipline is systems and data analysis. I work out what a system has to do before I write any code: who uses it, what data it handles, and where it is likely to fail. Then I build it. Full-stack development is how I deliver the work, not what I identify as.
+My main discipline is business analysis: I analyze business using data. I work out what a system has to do before I write any code: who uses it, what data it handles, and where it is likely to fail. Then I build it. Full-stack development is how I deliver the work, not what I identify as.
 
 My most recent project is ATLAS PSU, a teaching load assignment system for the College of Sciences. I led the 13-member group behind it and built the full-stack architecture. It won 1st Place, Most Innovative Study and Best Presenter at the 4th PAL-SU IT Department UI/UX Design Case Study Competition.
 
@@ -50,7 +50,7 @@ Frontends are written in plain HTML, CSS and JavaScript without frameworks. Othe
 
 | Domain | Details |
 |--------|---------|
-| Systems analysis and design | Requirements gathering, stakeholder interviews, case studies, system design |
+| Business analysis | Requirements gathering, stakeholder interviews, case studies, system design |
 | Data analytics | SQL, Python, Power BI, statistics. Excel in progress |
 | Optimization | CP-SAT constraint programming and genetic algorithms for scheduling |
 | Web analytics and SEO | GA4, Google Tag Manager, Search Console, structured data, Consent Mode v2 |
