@@ -23,7 +23,7 @@
 
 ## About
 
-I am a third-year Bachelor of Science in Information Technology student at Palawan State University. My specializations are data and systems analytics, and technical SEO. I was President of PSU-SITE, the university's IT student organization, from August 2025 to November 2026.
+I am a third-year Bachelor of Science in Information Technology student at Palawan State University. My focus is business analysis and technical SEO. I was President of PSU-SITE, the university's IT student organization, from August 2025 to November 2026.
 
 My main discipline is business analysis: I analyze business using data. I work out what a system has to do before I write any code: who uses it, what data it handles, and where it is likely to fail. Then I build it. Full-stack development is how I deliver the work, not what I identify as.
 
